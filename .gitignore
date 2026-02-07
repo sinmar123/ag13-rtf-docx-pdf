@@ -1,0 +1,19 @@
+# File RTF di input (troppo grandi per git)
+*.rtf
+
+# Config con dati reali (usare config.example.json come template)
+config.json
+
+# Output generati
+output/
+
+# Immagini di debug
+*.jpg
+*.png
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
